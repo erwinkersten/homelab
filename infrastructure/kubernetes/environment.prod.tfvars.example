@@ -30,7 +30,7 @@ cluster = {
   # kubernetes_version must be supported by that Talos release, see
   # https://docs.siderolabs.com/talos/latest/getting-started/support-matrix
   talos_version      = "v1.14.7" # renovate: github-releases=siderolabs/talos
-  kubernetes_version = "1.37.2" # renovate: github-releases=kubernetes/kubernetes extractVersion=^v(?<version>.+)$
+  kubernetes_version = "1.37.3" # renovate: github-releases=kubernetes/kubernetes extractVersion=^v(?<version>.+)$
 
   # Machine configuration format OpenTofu generates (the Talos provider's version contract).
   # Not updated by Renovate on purpose. Keep it pinned; nodes accept an older format.

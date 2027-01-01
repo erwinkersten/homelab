@@ -9,7 +9,7 @@ resources:
 helmCharts:
   - name: kcp
     repo: https://kcp-dev.github.io/helm-charts
-    version: 0.17.2
+    version: 0.17.3
     releaseName: kcp
     namespace: kcp
     valuesFile: kcp-values.yaml
